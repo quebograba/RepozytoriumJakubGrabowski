@@ -1,0 +1,5 @@
+Projekt: System zarządzania zadaniami dla studentów.
+Cel: umożliwić tworzenie, przypisywanie i śledzenie zadań.
+Technologie: Python, Flask, SQLite, HTML/CSS.
+Funkcje: logowanie użytkowników, role, powiadomienia, raporty.
+Zakres: MVP do końca semestru z testami jednostkowymi.

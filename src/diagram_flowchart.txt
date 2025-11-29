@@ -1,0 +1,55 @@
+Projekt: System zarządzania zadaniami dla studentów
+Technologie: Python / Flask / SQLite / HTML-CSS
+Zakres MVP: podstawowe tworzenie, przypisywanie, śledzenie zadań + logowanie + testy jednostkowe
+
+                  +-----------------------------------------------+
+                  |  System zarządzania zadaniami (MVP)          |
+                  |                                               |
+                  |   (use cases)                                 |
+                  |                                               |
+                  |    [ Logowanie / Autoryzacja ]                |
+                  |           (login, role-based access)          |
+                  |                                               |
+                  |    (Create Task)      (Assign Task)          |
+                  |    +------------+     +--------------+        |
+                  |    | Tworzenie  |-----| Przypisywanie |      |
+                  |    | zadania    |     | zadań        |      |
+                  |    +------------+     +--------------+        |
+                  |          |                    |              |
+                  |          |                    |              |
+                  |    +------------+     +--------------+        |
+                  |    | Przegląd   |-----| Aktualizacja |       |
+                  |    | zadań       |     | statusu      |      |
+                  |    +------------+     +--------------+        |
+                  |                                               |
+                  |    [ Powiadomienia ]  <-- wysyłanie/odbiór     |
+                  |                                               |
+                  |    [ Raporty / Eksport ]                       |
+                  |                                               |
+                  |    [ Zarządzanie rolami ] (Admin)              |
+                  |                                               |
+                  |    [ Testy jednostkowe / CI ]                  |
+                  +-----------------------------------------------+
+
+Aktory:
+   Student                     Instructor / Tutor                 Administrator
+    O                               O                                  O
+   /|\                             /|\                                /|\
+   / \                             / \                                / \
+
+Powiązania (skrót):
+ - Student -> Logowanie, Przegląd zadań, Aktualizacja statusu, Odbiór powiadomień
+ - Instructor -> Logowanie, Tworzenie zadania, Przypisywanie zadań, Przegląd zadań, Generowanie raportów, Powiadomienia
+ - Administrator -> Logowanie, Zarządzanie rolami, Generowanie raportów, Testy jednostkowe / konfiguracja CI
+
+MVP priorytety (kolejność implementacji):
+ 1. Autoryzacja i role (Flask-Login, SQLite users + role)
+ 2. Model zadań (CRUD) + przypisywanie
+ 3. Interfejs: listy zadań, edycja statusu (HTML/CSS)
+ 4. Powiadomienia (proste e-mail / wewnętrzne)
+ 5. Raporty podstawowe (CSV/PDF)
+ 6. Testy jednostkowe dla API i logiki
+
+Uwagi:
+ - Dla diagramu użyto uproszczonego widoku przypadków użycia; można rozwinąć o szczegóły (przypadki: komentarze, terminy, priorytety).
+ - Implementacja powiadomień i raportów może być oznaczona jako opcje asynchroniczne (cel po MVP).
