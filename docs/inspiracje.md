@@ -1,4 +1,4 @@
-# INSPIRACJE (słowa, skojarzenia, pomysły)
+# **INSPIRACJE (słowa, skojarzenia, pomysły)**
 - minimalizm, prostota, ergonomia
 - szybkość, responsywność, offline-first
 - personalizacja, rekomendacje, profile użytkowników
@@ -19,7 +19,7 @@
 - testy jednostkowe i e2e, CI/CD
 - dokumentacja użytkowa i techniczna
 
-### WSTĘPNE DANE WEJŚCIOWE
+### **WSTĘPNE DANE WEJŚCIOWE**
 - lista kategorii:
     - użytkownicy, zadania, projekty, tagi, powiadomienia
 - lista funkcji:
@@ -35,7 +35,7 @@
     - ustawienia prywatności i powiadomień
     - lokalizacja i język użytkownika
 
-#### LISTA ŹRÓDEŁ POMYSŁU
+#### **LISTA ŹRÓDEŁ POMYSŁU**
 - własna potrzeba (ułatwienie organizacji pracy)
 - znajomy / rozmowa z użytkownikiem końcowym
 - obserwacja rynku / konkurencja
