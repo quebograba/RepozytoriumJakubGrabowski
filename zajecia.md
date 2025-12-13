@@ -19,3 +19,7 @@ dodajmy jakies formatowanie np. **pogrubienie** albo *kursywe* albo ~przekreslen
 1. Pierwszy element
 2. drugi element
 3. trzeci element 
+
+
+| Nazwa kolumny | nazwa kolumny 2 | nazwa kolumny 3 |
+| --- | --- | --- |
