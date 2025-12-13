@@ -23,3 +23,5 @@ dodajmy jakies formatowanie np. **pogrubienie** albo *kursywe* albo ~przekreslen
 
 | Nazwa kolumny | nazwa kolumny 2 | nazwa kolumny 3 |
 | --- | --- | --- |
+|wiersz 1 a|wiersz 2 b|wiersz 3 c|
+
