@@ -27,7 +27,7 @@ dodajmy jakies formatowanie np. **pogrubienie** albo *kursywe* albo ~przekreslen
 
 ```mermaid
 flowchart TD
- A[Start] --> B[Etap 1]
- B --> C[Etap 2]
- C --> D[Stop]
+ A[mateusz] --> B[ma]
+ B --> C[problemy]
+ C --> D[alkoholowe]
 ```
