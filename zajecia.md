@@ -7,8 +7,7 @@ normalny tekst
 
 
 [Link do strony](https://google.pl)
-![Tekst alternatywny]
-(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEchCS6VpF18Jmss9iL0glz0QQ0THgHbCWHA&s)
+![Tekst alternatywny](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Jan_Pawe%C5%82_II_portret_Z._Koty%C5%82%C5%82o.jpg/960px-Jan_Pawe%C5%82_II_portret_Z._Koty%C5%82%C5%82o.jpg)
 
 ## Sekcja 1
 dodajmy jakies formatowanie np. **pogrubienie** albo *kursywe* albo ~przekreslenie~_pogrubienie_ i _kursywa_ wystepuje tez w alternatywnej wersji.
